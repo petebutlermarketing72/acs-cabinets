@@ -12,13 +12,9 @@ A one-page questionnaire for Andy Yeates (ACS Cabinets & Shopfitting, Burleigh H
 | `thanks.html` | Thank-you page. The form posts here, and it clears Andy's saved answers. |
 | `favicon.svg`, `img/`, `fonts/` | Summit Up Digital branding: tab icon, logo and Manrope (self-hosted, copied from the proposals site). |
 
-## Before you deploy
+## Contact email
 
-Replace the `PETE_EMAIL` placeholder with your email address. It appears in `index.html` (step 7) and `thanks.html`:
-
-```sh
-grep -rl PETE_EMAIL . | xargs sed -i '' 's/PETE_EMAIL/you@example.com/g'
-```
+The "email them to Pete" links in `index.html` (step 7) and `thanks.html` go to info@summitupdigital.co.uk.
 
 ## Deploy to Netlify
 
