@@ -10,7 +10,7 @@ A one-page questionnaire for Andy Yeates (ACS Cabinets & Shopfitting, Burleigh H
 | `styles.css` | All styles (mobile first). |
 | `questionnaire.js` | Step-by-step navigation, autosave to localStorage, show/hide follow-up boxes, logo size check. |
 | `thanks.html` | Thank-you page. The form posts here, and it clears Andy's saved answers. |
-| `favicon.svg` | Tab icon. |
+| `favicon.svg`, `img/`, `fonts/` | Summit Up Digital branding: tab icon, logo and Manrope (self-hosted, copied from the proposals site). |
 
 ## Before you deploy
 
