@@ -1,0 +1,604 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#2a2522">
+  <title>Website questionnaire · ACS Cabinets &amp; Shopfitting</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+
+<header class="masthead">
+  <div class="wrap">
+    <p class="masthead__eyebrow">ACS Cabinets &amp; Shopfitting</p>
+    <h1 class="masthead__title">Your website questionnaire</h1>
+    <p class="masthead__intro">Hi Andy, this is everything I need to build your new website. It should take about 20 to 30 minutes. Short answers and dot points are perfectly fine. If a question doesn't apply, leave it blank. If something is easier to explain over the phone, just write 'call me'. Your answers save automatically on this device.</p>
+    <p class="masthead__sign">Cheers, Pete</p>
+
+    <div class="masthead__tools js-only">
+      <p class="restored" id="restored" hidden>Welcome back. Your saved answers have been loaded.</p>
+      <button type="button" class="linkbtn" id="clear-open">Clear saved answers</button>
+      <div class="confirm" id="clear-confirm" hidden>
+        <p>This wipes everything you've typed on this device. Are you sure?</p>
+        <div class="confirm__actions">
+          <button type="button" class="btn btn--danger" id="clear-yes">Yes, clear it</button>
+          <button type="button" class="btn btn--ghost" id="clear-no">Cancel</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div class="progress js-only" id="progress">
+  <div class="wrap">
+    <div class="progress__row">
+      <label class="progress__label" for="step-jump">Step <span id="step-num">1</span> of <span id="step-total">8</span></label>
+      <select id="step-jump" class="progress__jump" aria-label="Jump to a section"></select>
+    </div>
+    <div class="progress__bar" aria-hidden="true"><span id="progress-fill"></span></div>
+    <p class="progress__status" id="save-status" role="status"></p>
+  </div>
+</div>
+
+<main class="wrap">
+<form name="acs-questionnaire" id="questionnaire" method="POST" action="/thanks.html" enctype="multipart/form-data" data-netlify="true" netlify-honeypot="bot-field">
+  <input type="hidden" name="form-name" value="acs-questionnaire">
+  <p class="honeypot" aria-hidden="true">
+    <label>Leave this empty: <input name="bot-field" tabindex="-1" autocomplete="off"></label>
+  </p>
+
+  <!-- ===================== SECTION 1 ===================== -->
+  <section class="step" data-title="Check my details" aria-labelledby="h-step-1">
+    <h2 id="h-step-1" tabindex="-1">Details I already have</h2>
+    <p class="step__intro">Here's what I found online. Please check each one and tell me if anything is wrong or out of date.</p>
+
+    <fieldset class="check">
+      <legend><span class="check__label">Business name</span><span class="check__value">ACS Cabinets &amp; Shopfitting</span></legend>
+      <div class="choices choices--2">
+        <label class="choice"><input type="radio" name="s1_business_name" value="Correct"><span>Correct</span></label>
+        <label class="choice"><input type="radio" name="s1_business_name" value="Needs changing"><span>Needs changing</span></label>
+      </div>
+      <div class="reveal" data-when="s1_business_name=Needs changing">
+        <label for="s1_business_name_change">What should it say?</label>
+        <textarea id="s1_business_name_change" name="s1_business_name_change" rows="2"></textarea>
+      </div>
+    </fieldset>
+
+    <fieldset class="check">
+      <legend><span class="check__label">Owner</span><span class="check__value">Andy Yeates</span></legend>
+      <div class="choices choices--2">
+        <label class="choice"><input type="radio" name="s1_owner" value="Correct"><span>Correct</span></label>
+        <label class="choice"><input type="radio" name="s1_owner" value="Needs changing"><span>Needs changing</span></label>
+      </div>
+      <div class="reveal" data-when="s1_owner=Needs changing">
+        <label for="s1_owner_change">What should it say?</label>
+        <textarea id="s1_owner_change" name="s1_owner_change" rows="2"></textarea>
+      </div>
+    </fieldset>
+
+    <fieldset class="check">
+      <legend><span class="check__label">Address</span><span class="check__value">15 Gardenia Grove, Burleigh Heads QLD 4220</span></legend>
+      <div class="choices choices--2">
+        <label class="choice"><input type="radio" name="s1_address" value="Correct"><span>Correct</span></label>
+        <label class="choice"><input type="radio" name="s1_address" value="Needs changing"><span>Needs changing</span></label>
+      </div>
+      <div class="reveal" data-when="s1_address=Needs changing">
+        <label for="s1_address_change">What should it say?</label>
+        <textarea id="s1_address_change" name="s1_address_change" rows="2"></textarea>
+      </div>
+    </fieldset>
+
+    <fieldset class="check">
+      <legend><span class="check__label">Phone</span><span class="check__value">0415 863 636</span></legend>
+      <div class="choices choices--2">
+        <label class="choice"><input type="radio" name="s1_phone" value="Correct"><span>Correct</span></label>
+        <label class="choice"><input type="radio" name="s1_phone" value="Needs changing"><span>Needs changing</span></label>
+      </div>
+      <div class="reveal" data-when="s1_phone=Needs changing">
+        <label for="s1_phone_change">What should it say?</label>
+        <textarea id="s1_phone_change" name="s1_phone_change" rows="2"></textarea>
+      </div>
+    </fieldset>
+
+    <fieldset class="check">
+      <legend><span class="check__label">Email</span><span class="check__value">acscabinets1@gmail.com</span></legend>
+      <div class="choices choices--2">
+        <label class="choice"><input type="radio" name="s1_email" value="Correct"><span>Correct</span></label>
+        <label class="choice"><input type="radio" name="s1_email" value="Needs changing"><span>Needs changing</span></label>
+      </div>
+      <div class="reveal" data-when="s1_email=Needs changing">
+        <label for="s1_email_change">What should it say?</label>
+        <textarea id="s1_email_change" name="s1_email_change" rows="2"></textarea>
+      </div>
+    </fieldset>
+
+    <fieldset class="check">
+      <legend><span class="check__label">Opening hours</span><span class="check__value">Mon to Fri 9am to 6pm, Sat and Sun closed</span></legend>
+      <div class="choices choices--2">
+        <label class="choice"><input type="radio" name="s1_hours" value="Correct"><span>Correct</span></label>
+        <label class="choice"><input type="radio" name="s1_hours" value="Needs changing"><span>Needs changing</span></label>
+      </div>
+      <div class="reveal" data-when="s1_hours=Needs changing">
+        <label for="s1_hours_change">What should it say?</label>
+        <textarea id="s1_hours_change" name="s1_hours_change" rows="2"></textarea>
+      </div>
+    </fieldset>
+
+    <fieldset class="check">
+      <legend><span class="check__label">Instagram</span><span class="check__value">instagram.com/acscabinets</span></legend>
+      <div class="choices choices--2">
+        <label class="choice"><input type="radio" name="s1_instagram" value="Correct"><span>Correct</span></label>
+        <label class="choice"><input type="radio" name="s1_instagram" value="Needs changing"><span>Needs changing</span></label>
+      </div>
+      <div class="reveal" data-when="s1_instagram=Needs changing">
+        <label for="s1_instagram_change">What should it say?</label>
+        <textarea id="s1_instagram_change" name="s1_instagram_change" rows="2"></textarea>
+      </div>
+    </fieldset>
+
+    <fieldset class="check">
+      <legend><span class="check__label">Facebook</span><span class="check__value">facebook.com/ACScabinetsandshopfitting</span></legend>
+      <div class="choices choices--2">
+        <label class="choice"><input type="radio" name="s1_facebook" value="Correct"><span>Correct</span></label>
+        <label class="choice"><input type="radio" name="s1_facebook" value="Needs changing"><span>Needs changing</span></label>
+      </div>
+      <div class="reveal" data-when="s1_facebook=Needs changing">
+        <label for="s1_facebook_change">What should it say?</label>
+        <textarea id="s1_facebook_change" name="s1_facebook_change" rows="2"></textarea>
+      </div>
+    </fieldset>
+
+    <fieldset class="check">
+      <legend><span class="check__label">Google Business Profile</span><span class="check__value">Listed as "Cabinet maker in Burleigh Heads"</span></legend>
+      <div class="choices choices--2">
+        <label class="choice"><input type="radio" name="s1_google_profile" value="Correct"><span>Correct</span></label>
+        <label class="choice"><input type="radio" name="s1_google_profile" value="Needs changing"><span>Needs changing</span></label>
+      </div>
+      <div class="reveal" data-when="s1_google_profile=Needs changing">
+        <label for="s1_google_profile_change">What should it say?</label>
+        <textarea id="s1_google_profile_change" name="s1_google_profile_change" rows="2"></textarea>
+      </div>
+    </fieldset>
+
+    <fieldset class="check">
+      <legend><span class="check__label">Services</span><span class="check__value">Kitchens, bathrooms, bedroom storage and wardrobes, commercial shopfitting. All bespoke.</span></legend>
+      <div class="choices choices--2">
+        <label class="choice"><input type="radio" name="s1_services" value="Correct"><span>Correct</span></label>
+        <label class="choice"><input type="radio" name="s1_services" value="Needs changing"><span>Needs changing</span></label>
+      </div>
+      <div class="reveal" data-when="s1_services=Needs changing">
+        <label for="s1_services_change">What should it say?</label>
+        <textarea id="s1_services_change" name="s1_services_change" rows="2"></textarea>
+      </div>
+    </fieldset>
+
+    <fieldset class="q">
+      <legend>Should the website show your full street address, or just the suburb?</legend>
+      <p class="hint">If you work from home, most tradies show the suburb only.</p>
+      <div class="choices">
+        <label class="choice"><input type="radio" name="s1_show_address" value="Full address"><span>Full address</span></label>
+        <label class="choice"><input type="radio" name="s1_show_address" value="Suburb only"><span>Suburb only</span></label>
+        <label class="choice"><input type="radio" name="s1_show_address" value="Not sure"><span>Not sure</span></label>
+      </div>
+    </fieldset>
+
+    <fieldset class="q">
+      <legend>I found Google reviews from Anneke Menrath, Jaime Mckavanagh and Isaac van der Meer. OK to quote them on the site?</legend>
+      <div class="choices">
+        <label class="choice"><input type="radio" name="s1_quote_reviews" value="Yes"><span>Yes</span></label>
+        <label class="choice"><input type="radio" name="s1_quote_reviews" value="No"><span>No</span></label>
+        <label class="choice"><input type="radio" name="s1_quote_reviews" value="Ask me"><span>Ask me</span></label>
+      </div>
+    </fieldset>
+  </section>
+
+  <!-- ===================== SECTION 2 ===================== -->
+  <section class="step" data-title="Pages" aria-labelledby="h-step-2">
+    <h2 id="h-step-2" tabindex="-1">Proposed pages</h2>
+    <p class="step__intro">Here's the set of pages I'd suggest. They're all set to Keep. Tap Drop on any you don't want.</p>
+
+    <fieldset class="page">
+      <legend class="page__name">Home</legend>
+      <p class="page__desc">Who you are, what you do, best project photos, reviews, and a clear "Get a quote" button.</p>
+      <div class="choices choices--2">
+        <label class="choice"><input type="radio" name="s2_page_home" value="Keep" checked><span>Keep</span></label>
+        <label class="choice"><input type="radio" name="s2_page_home" value="Drop"><span>Drop</span></label>
+      </div>
+    </fieldset>
+
+    <fieldset class="page">
+      <legend class="page__name">About</legend>
+      <p class="page__desc">Your story, experience, how you work, and why choose ACS.</p>
+      <div class="choices choices--2">
+        <label class="choice"><input type="radio" name="s2_page_about" value="Keep" checked><span>Keep</span></label>
+        <label class="choice"><input type="radio" name="s2_page_about" value="Drop"><span>Drop</span></label>
+      </div>
+    </fieldset>
+
+    <fieldset class="page">
+      <legend class="page__name">Kitchens</legend>
+      <p class="page__desc">Custom kitchens, styles, materials, recent jobs.</p>
+      <div class="choices choices--2">
+        <label class="choice"><input type="radio" name="s2_page_kitchens" value="Keep" checked><span>Keep</span></label>
+        <label class="choice"><input type="radio" name="s2_page_kitchens" value="Drop"><span>Drop</span></label>
+      </div>
+    </fieldset>
+
+    <fieldset class="page">
+      <legend class="page__name">Bathrooms</legend>
+      <p class="page__desc">Vanities and bathroom cabinetry.</p>
+      <div class="choices choices--2">
+        <label class="choice"><input type="radio" name="s2_page_bathrooms" value="Keep" checked><span>Keep</span></label>
+        <label class="choice"><input type="radio" name="s2_page_bathrooms" value="Drop"><span>Drop</span></label>
+      </div>
+    </fieldset>
+
+    <fieldset class="page">
+      <legend class="page__name">Wardrobes &amp; Storage</legend>
+      <p class="page__desc">Built-in wardrobes, walk-in robes, bedroom and home storage.</p>
+      <div class="choices choices--2">
+        <label class="choice"><input type="radio" name="s2_page_wardrobes" value="Keep" checked><span>Keep</span></label>
+        <label class="choice"><input type="radio" name="s2_page_wardrobes" value="Drop"><span>Drop</span></label>
+      </div>
+    </fieldset>
+
+    <fieldset class="page">
+      <legend class="page__name">Shopfitting &amp; Commercial</legend>
+      <p class="page__desc">Shop fit-outs, counters, office and retail joinery.</p>
+      <div class="choices choices--2">
+        <label class="choice"><input type="radio" name="s2_page_shopfitting" value="Keep" checked><span>Keep</span></label>
+        <label class="choice"><input type="radio" name="s2_page_shopfitting" value="Drop"><span>Drop</span></label>
+      </div>
+    </fieldset>
+
+    <fieldset class="page">
+      <legend class="page__name">Gallery / Our Work</legend>
+      <p class="page__desc">Photos of finished jobs, sorted by type.</p>
+      <div class="choices choices--2">
+        <label class="choice"><input type="radio" name="s2_page_gallery" value="Keep" checked><span>Keep</span></label>
+        <label class="choice"><input type="radio" name="s2_page_gallery" value="Drop"><span>Drop</span></label>
+      </div>
+    </fieldset>
+
+    <fieldset class="page">
+      <legend class="page__name">Contact</legend>
+      <p class="page__desc">Phone, email, enquiry form, service area map.</p>
+      <div class="choices choices--2">
+        <label class="choice"><input type="radio" name="s2_page_contact" value="Keep" checked><span>Keep</span></label>
+        <label class="choice"><input type="radio" name="s2_page_contact" value="Drop"><span>Drop</span></label>
+      </div>
+    </fieldset>
+
+    <div class="q">
+      <label for="s2_extra_pages">Any other pages you'd like?</label>
+      <p class="hint" id="s2_extra_pages_hint">For example laundries, TV units, home offices, FAQs.</p>
+      <textarea id="s2_extra_pages" name="s2_extra_pages" rows="3" aria-describedby="s2_extra_pages_hint"></textarea>
+    </div>
+  </section>
+
+  <!-- ===================== SECTION 3a: About you ===================== -->
+  <section class="step" data-title="About you" aria-labelledby="h-step-3">
+    <h2 id="h-step-3" tabindex="-1">About you and the business</h2>
+    <p class="step__intro">This is what makes the About page sound like you rather than a generic cabinet company.</p>
+
+    <div class="q">
+      <label for="s3_about_experience">How long have you been a cabinet maker, and when did you start ACS?</label>
+      <textarea id="s3_about_experience" name="s3_about_experience" rows="3"></textarea>
+    </div>
+    <div class="q">
+      <label for="s3_about_background">What's your background?</label>
+      <p class="hint" id="s3_about_background_hint">Apprenticeship, previous companies, notable projects.</p>
+      <textarea id="s3_about_background" name="s3_about_background" rows="4" aria-describedby="s3_about_background_hint"></textarea>
+    </div>
+    <div class="q">
+      <label for="s3_about_team">Do you work alone or with a team or subcontractors?</label>
+      <textarea id="s3_about_team" name="s3_about_team" rows="3"></textarea>
+    </div>
+    <div class="q">
+      <label for="s3_about_qbcc">Are you QBCC licensed? What's your licence number?</label>
+      <textarea id="s3_about_qbcc" name="s3_about_qbcc" rows="2"></textarea>
+    </div>
+    <div class="q">
+      <label for="s3_about_insurance_awards">Any insurance, associations or awards to mention?</label>
+      <p class="hint" id="s3_about_insurance_awards_hint">For example Master Builders or HIA.</p>
+      <textarea id="s3_about_insurance_awards" name="s3_about_insurance_awards" rows="3" aria-describedby="s3_about_insurance_awards_hint"></textarea>
+    </div>
+    <div class="q">
+      <label for="s3_about_acs_meaning">What does "ACS" stand for, if anything?</label>
+      <textarea id="s3_about_acs_meaning" name="s3_about_acs_meaning" rows="2"></textarea>
+    </div>
+    <div class="q">
+      <label for="s3_about_why_choose">In a sentence, why should someone choose you over a bigger kitchen company?</label>
+      <textarea id="s3_about_why_choose" name="s3_about_why_choose" rows="3"></textarea>
+    </div>
+  </section>
+
+  <!-- ===================== SECTION 3b: Services ===================== -->
+  <section class="step" data-title="Services" aria-labelledby="h-step-4">
+    <h2 id="h-step-4" tabindex="-1">Services</h2>
+    <p class="step__intro">This helps me decide what goes front and centre on the site.</p>
+
+    <div class="q">
+      <label for="s3_services_main">Which services bring in the most work? Which would you like more of?</label>
+      <textarea id="s3_services_main" name="s3_services_main" rows="3"></textarea>
+    </div>
+    <div class="q">
+      <label for="s3_services_exclusions">Anything you don't do? Do you organise other trades for these?</label>
+      <p class="hint" id="s3_services_exclusions_hint">For example plumbing, electrical, stone benchtops, tiling.</p>
+      <textarea id="s3_services_exclusions" name="s3_services_exclusions" rows="3" aria-describedby="s3_services_exclusions_hint"></textarea>
+    </div>
+    <fieldset class="q">
+      <legend>Do you supply and install, install only, or both?</legend>
+      <div class="choices">
+        <label class="choice"><input type="radio" name="s3_services_install_type" value="Supply and install"><span>Supply and install</span></label>
+        <label class="choice"><input type="radio" name="s3_services_install_type" value="Install only"><span>Install only</span></label>
+        <label class="choice"><input type="radio" name="s3_services_install_type" value="Both"><span>Both</span></label>
+      </div>
+    </fieldset>
+    <div class="q">
+      <label for="s3_services_brands">Materials and brands you use</label>
+      <p class="hint" id="s3_services_brands_hint">For example Polytec, Laminex, Blum, Hettich, 2pac, timber veneer.</p>
+      <textarea id="s3_services_brands" name="s3_services_brands" rows="3" aria-describedby="s3_services_brands_hint"></textarea>
+    </div>
+    <div class="q">
+      <label for="s3_services_design">Do you design the job yourself, or work from the client's or builder's plans?</label>
+      <textarea id="s3_services_design" name="s3_services_design" rows="3"></textarea>
+    </div>
+    <div class="q">
+      <label for="s3_services_timeframe">Typical timeframe from first meeting to installation</label>
+      <textarea id="s3_services_timeframe" name="s3_services_timeframe" rows="2"></textarea>
+    </div>
+    <div class="q">
+      <label for="s3_services_pricing">Rough starting price or typical budget range</label>
+      <p class="hint" id="s3_services_pricing_hint">Only if you're happy for it to be shown on the site.</p>
+      <textarea id="s3_services_pricing" name="s3_services_pricing" rows="2" aria-describedby="s3_services_pricing_hint"></textarea>
+    </div>
+    <div class="q">
+      <label for="s3_services_commercial">What types of shopfitting or commercial jobs have you done? Any well-known clients we can name?</label>
+      <textarea id="s3_services_commercial" name="s3_services_commercial" rows="4"></textarea>
+    </div>
+  </section>
+
+  <!-- ===================== SECTION 3c: Customers + process ===================== -->
+  <section class="step" data-title="Customers &amp; how you work" aria-labelledby="h-step-5">
+    <h2 id="h-step-5" tabindex="-1">Your customers and area</h2>
+
+    <fieldset class="q">
+      <legend>Who are your usual customers?</legend>
+      <p class="hint">Tick as many as apply.</p>
+      <div class="choices">
+        <label class="choice"><input type="checkbox" name="s3_customers_homeowners" value="Yes"><span>Homeowners</span></label>
+        <label class="choice"><input type="checkbox" name="s3_customers_builders" value="Yes"><span>Builders</span></label>
+        <label class="choice"><input type="checkbox" name="s3_customers_designers" value="Yes"><span>Designers / architects</span></label>
+        <label class="choice"><input type="checkbox" name="s3_customers_businesses" value="Yes"><span>Businesses</span></label>
+        <label class="choice"><input type="checkbox" name="s3_customers_other" value="Yes"><span>Other</span></label>
+      </div>
+      <div class="reveal" data-when="s3_customers_other=Yes">
+        <label for="s3_customers_other_detail">Who else?</label>
+        <input type="text" id="s3_customers_other_detail" name="s3_customers_other_detail">
+      </div>
+    </fieldset>
+    <div class="q">
+      <label for="s3_customers_areas">Which suburbs or areas do you cover?</label>
+      <textarea id="s3_customers_areas" name="s3_customers_areas" rows="3"></textarea>
+    </div>
+    <div class="q">
+      <label for="s3_customers_faqs">What questions do customers always ask you?</label>
+      <p class="hint" id="s3_customers_faqs_hint">These make great FAQs, and Google likes them too.</p>
+      <textarea id="s3_customers_faqs" name="s3_customers_faqs" rows="4" aria-describedby="s3_customers_faqs_hint"></textarea>
+    </div>
+
+    <h3 class="subhead">How you work</h3>
+    <div class="q">
+      <label for="s3_process_steps">Walk me through your process</label>
+      <p class="hint" id="s3_process_steps_hint">Enquiry, measure, design, quote, build, install. Dot points are fine.</p>
+      <textarea id="s3_process_steps" name="s3_process_steps" rows="6" aria-describedby="s3_process_steps_hint"></textarea>
+    </div>
+    <fieldset class="q">
+      <legend>Is the first measure and quote free?</legend>
+      <div class="choices">
+        <label class="choice"><input type="radio" name="s3_process_free_quote" value="Yes"><span>Yes</span></label>
+        <label class="choice"><input type="radio" name="s3_process_free_quote" value="No"><span>No</span></label>
+        <label class="choice"><input type="radio" name="s3_process_free_quote" value="Depends"><span>Depends</span></label>
+      </div>
+      <div class="reveal" data-when="s3_process_free_quote=Depends">
+        <label for="s3_process_free_quote_detail">Depends on what?</label>
+        <textarea id="s3_process_free_quote_detail" name="s3_process_free_quote_detail" rows="2"></textarea>
+      </div>
+    </fieldset>
+    <div class="q">
+      <label for="s3_process_workshop">Do you have a workshop or showroom people can visit?</label>
+      <textarea id="s3_process_workshop" name="s3_process_workshop" rows="2"></textarea>
+    </div>
+    <div class="q">
+      <label for="s3_process_warranty">Do you offer a warranty on workmanship? How long?</label>
+      <textarea id="s3_process_warranty" name="s3_process_warranty" rows="2"></textarea>
+    </div>
+  </section>
+
+  <!-- ===================== SECTION 3d: Look + enquiries ===================== -->
+  <section class="step" data-title="Look &amp; enquiries" aria-labelledby="h-step-6">
+    <h2 id="h-step-6" tabindex="-1">Look and feel</h2>
+
+    <div class="q">
+      <label for="s3_look_likes">Any websites you like the look of? What do you like about them?</label>
+      <p class="hint" id="s3_look_likes_hint">Any industry. Just paste the web address and a few words.</p>
+      <textarea id="s3_look_likes" name="s3_look_likes" rows="4" aria-describedby="s3_look_likes_hint"></textarea>
+    </div>
+    <div class="q">
+      <label for="s3_look_dislikes">Any you don't like?</label>
+      <textarea id="s3_look_dislikes" name="s3_look_dislikes" rows="3"></textarea>
+    </div>
+    <div class="q">
+      <label for="s3_look_colours">Colours you'd like used, or avoided</label>
+      <textarea id="s3_look_colours" name="s3_look_colours" rows="2"></textarea>
+    </div>
+    <div class="q">
+      <label for="s3_look_three_words">Three words that describe your business</label>
+      <input type="text" id="s3_look_three_words" name="s3_look_three_words">
+    </div>
+
+    <h3 class="subhead">Enquiries</h3>
+    <fieldset class="q">
+      <legend>Best way for new customers to contact you</legend>
+      <p class="hint">Tick as many as you like.</p>
+      <div class="choices">
+        <label class="choice"><input type="checkbox" name="s3_enquiries_by_phone" value="Yes"><span>Phone</span></label>
+        <label class="choice"><input type="checkbox" name="s3_enquiries_by_email" value="Yes"><span>Email</span></label>
+        <label class="choice"><input type="checkbox" name="s3_enquiries_by_form" value="Yes"><span>Website form</span></label>
+        <label class="choice"><input type="checkbox" name="s3_enquiries_by_sms" value="Yes"><span>Text / SMS</span></label>
+        <label class="choice"><input type="checkbox" name="s3_enquiries_by_whatsapp" value="Yes"><span>WhatsApp</span></label>
+      </div>
+    </fieldset>
+    <div class="q">
+      <label for="s3_enquiries_email">Which email should website enquiries go to?</label>
+      <input type="text" id="s3_enquiries_email" name="s3_enquiries_email" inputmode="email" autocomplete="off" autocapitalize="off" spellcheck="false">
+    </div>
+    <fieldset class="q">
+      <legend>What should the website enquiry form ask customers for?</legend>
+      <p class="hint">Tick as many as you like.</p>
+      <div class="choices">
+        <label class="choice"><input type="checkbox" name="s3_enquiries_form_job_type" value="Yes"><span>Job type</span></label>
+        <label class="choice"><input type="checkbox" name="s3_enquiries_form_suburb" value="Yes"><span>Suburb</span></label>
+        <label class="choice"><input type="checkbox" name="s3_enquiries_form_budget" value="Yes"><span>Budget</span></label>
+        <label class="choice"><input type="checkbox" name="s3_enquiries_form_timeframe" value="Yes"><span>Timeframe</span></label>
+        <label class="choice"><input type="checkbox" name="s3_enquiries_form_uploads" value="Yes"><span>Photos or plans upload</span></label>
+        <label class="choice"><input type="checkbox" name="s3_enquiries_form_other" value="Yes"><span>Other</span></label>
+      </div>
+      <div class="reveal" data-when="s3_enquiries_form_other=Yes">
+        <label for="s3_enquiries_form_other_detail">What else should it ask?</label>
+        <input type="text" id="s3_enquiries_form_other_detail" name="s3_enquiries_form_other_detail">
+      </div>
+    </fieldset>
+    <fieldset class="q">
+      <legend>Would you like a click-to-call button on mobile?</legend>
+      <p class="hint">A button that rings you with one tap when someone's on their phone.</p>
+      <div class="choices choices--2">
+        <label class="choice"><input type="radio" name="s3_enquiries_click_to_call" value="Yes"><span>Yes</span></label>
+        <label class="choice"><input type="radio" name="s3_enquiries_click_to_call" value="No"><span>No</span></label>
+      </div>
+    </fieldset>
+  </section>
+
+  <!-- ===================== SECTION 4 ===================== -->
+  <section class="step" data-title="What to send" aria-labelledby="h-step-7">
+    <h2 id="h-step-7" tabindex="-1">What I need from you</h2>
+    <p class="step__intro">Tick whatever you'll be sending me, so I know what to look out for.</p>
+    <p class="callout">Photos make the biggest difference, so they're the top priority. Phone photos are fine if they're bright, in focus and full size (not screenshots or Facebook downloads).</p>
+
+    <fieldset class="q">
+      <legend>Photos</legend>
+      <div class="choices">
+        <label class="choice"><input type="checkbox" name="s4_photos_best_jobs" value="Will send"><span>10 to 20 of your best finished jobs (mix of kitchens, bathrooms, wardrobes, shopfits)</span></label>
+        <label class="choice"><input type="checkbox" name="s4_photos_before_after" value="Will send"><span>Before and after shots</span></label>
+        <label class="choice"><input type="checkbox" name="s4_photos_closeups" value="Will send"><span>Close-ups of detail work: joins, handles, drawers, finishes</span></label>
+        <label class="choice"><input type="checkbox" name="s4_photos_at_work" value="Will send"><span>Photos of you at work or in the workshop</span></label>
+        <label class="choice"><input type="checkbox" name="s4_photos_portrait" value="Will send"><span>A friendly photo of you for the About page</span></label>
+        <label class="choice"><input type="checkbox" name="s4_photos_suburbs" value="Will send"><span>Which suburb each job was in, if you remember</span></label>
+      </div>
+    </fieldset>
+
+    <fieldset class="q">
+      <legend>Branding</legend>
+      <div class="choices">
+        <label class="choice"><input type="checkbox" name="s4_branding_logo" value="Will send"><span>Logo, best quality file available</span></label>
+        <label class="choice"><input type="checkbox" name="s4_branding_colours_fonts" value="Will send"><span>Brand colours or fonts, if any</span></label>
+        <label class="choice"><input type="checkbox" name="s4_branding_signage_photo" value="Will send"><span>Photo of your van signage or business card, if there's no logo file</span></label>
+      </div>
+    </fieldset>
+
+    <fieldset class="q">
+      <legend>Text and trust</legend>
+      <div class="field">
+        <label for="s4_abn">ABN</label>
+        <input type="text" id="s4_abn" name="s4_abn" inputmode="numeric" autocomplete="off">
+      </div>
+      <p class="linked">QBCC licence number: <strong id="qbcc-mirror">not filled in yet</strong>. <a href="#s3_about_qbcc" data-goto="s3_about_qbcc">Edit in "About you"</a></p>
+      <div class="choices">
+        <label class="choice"><input type="checkbox" name="s4_trust_reviews" value="Will send"><span>Other customer reviews or thank-you messages</span></label>
+        <label class="choice"><input type="checkbox" name="s4_trust_partners" value="Will send"><span>Names of builders or businesses you regularly work with (with their permission)</span></label>
+        <label class="choice"><input type="checkbox" name="s4_trust_brochures" value="Will send"><span>Existing brochures, quotes or flyers with wording you like</span></label>
+      </div>
+    </fieldset>
+
+    <h3 class="subhead">Sending your files</h3>
+    <div class="q">
+      <label for="s4_photos_link">Link to your photos</label>
+      <p class="hint" id="s4_photos_link_hint">A Google Drive, Dropbox or WeTransfer link. Google Drive tip: open the folder, tap Share, set General access to "Anyone with the link", then Copy link and paste it here.</p>
+      <input type="text" id="s4_photos_link" name="s4_photos_link" inputmode="url" autocomplete="off" autocapitalize="off" spellcheck="false" aria-describedby="s4_photos_link_hint">
+    </div>
+    <p class="callout callout--plain">Or just email them to Pete at <a href="mailto:PETE_EMAIL">PETE_EMAIL</a>.</p>
+
+    <div class="q">
+      <label for="s4_logo_file">Logo file (optional)</label>
+      <p class="hint" id="s4_logo_file_hint">One file, under 8 MB. Anything bigger, please email it or add it to your photo link.</p>
+      <input type="file" id="s4_logo_file" name="s4_logo_file" accept="image/*,.pdf,.svg,.ai,.eps" aria-describedby="s4_logo_file_hint">
+      <p class="error" id="s4_logo_file_error" hidden>That file is over 8 MB, so it won't go through. Please email it to me instead.</p>
+    </div>
+  </section>
+
+  <!-- ===================== SECTION 5 ===================== -->
+  <section class="step" data-title="Domain &amp; finish" aria-labelledby="h-step-8">
+    <h2 id="h-step-8" tabindex="-1">Domain, email and next steps</h2>
+
+    <div class="q">
+      <label for="s5_domain">Do you already own a web address (e.g. acscabinets.com.au)? Who is it registered with?</label>
+      <textarea id="s5_domain" name="s5_domain" rows="2"></textarea>
+    </div>
+    <div class="q">
+      <label for="s5_existing_site">Do you have an existing website or hosting account?</label>
+      <p class="hint hint--warn" id="s5_existing_site_hint">Please don't type passwords here. I'll get logins from you by phone.</p>
+      <textarea id="s5_existing_site" name="s5_existing_site" rows="2" aria-describedby="s5_existing_site_hint"></textarea>
+    </div>
+    <fieldset class="q">
+      <legend>Would you like a professional email address (e.g. andy@acscabinets.com.au) instead of Gmail?</legend>
+      <div class="choices">
+        <label class="choice"><input type="radio" name="s5_pro_email" value="Yes"><span>Yes</span></label>
+        <label class="choice"><input type="radio" name="s5_pro_email" value="No"><span>No</span></label>
+        <label class="choice"><input type="radio" name="s5_pro_email" value="Not sure"><span>Not sure</span></label>
+      </div>
+    </fieldset>
+    <div class="q">
+      <label for="s5_social_access">Who has access to your Google Business Profile, Facebook and Instagram?</label>
+      <textarea id="s5_social_access" name="s5_social_access" rows="3"></textarea>
+    </div>
+    <div class="q">
+      <label for="s5_live_date">Is there a date you'd like the site live by?</label>
+      <p class="hint" id="s5_live_date_hint">Optional. Leave blank if there's no rush.</p>
+      <input type="date" id="s5_live_date" name="s5_live_date" aria-describedby="s5_live_date_hint">
+    </div>
+
+    <div class="final">
+      <h3 class="subhead">Last bit</h3>
+      <div class="q">
+        <label for="s5_your_name">Your name <span class="req">(required)</span></label>
+        <input type="text" id="s5_your_name" name="s5_your_name" autocomplete="name" required>
+      </div>
+      <div class="q">
+        <label for="s5_your_email">Your email <span class="req">(required)</span></label>
+        <input type="email" id="s5_your_email" name="s5_your_email" autocomplete="email" autocapitalize="off" spellcheck="false" required>
+      </div>
+      <div class="q">
+        <label for="s5_anything_else">Anything else you'd like to tell me?</label>
+        <textarea id="s5_anything_else" name="s5_anything_else" rows="4"></textarea>
+      </div>
+      <button type="submit" class="btn btn--primary btn--big" id="send-btn">Send to Pete</button>
+      <p class="hint hint--centre">Nothing is sent until you tap this button.</p>
+    </div>
+  </section>
+</form>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <p>Questionnaire for ACS Cabinets &amp; Shopfitting. Stuck on anything? Just write "call me" and I'll ring you.</p>
+  </div>
+</footer>
+
+<script src="questionnaire.js"></script>
+</body>
+</html>
